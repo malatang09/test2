@@ -11,3 +11,4 @@ function saygoodbye() {
   console.log("Goodbye from github!");
 }
 saygoodbye();
+console.log("skibidi dub dub !");
