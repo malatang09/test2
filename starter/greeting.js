@@ -12,3 +12,4 @@ function saygoodbye() {
 }
 saygoodbye();
 console.log("skibidi dub dub !");
+console.log("huhha!");
