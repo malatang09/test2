@@ -5,3 +5,9 @@
 console.log("Hello, git!");
 console.log("Hello, mala!");
 console.log("Hello from github!");
+function saygoodbye() {
+  console.log("Goodbye, git!");
+  console.log("Goodbye, mala!");
+  console.log("Goodbye from github!");
+}
+saygoodbye();
